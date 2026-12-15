@@ -89,11 +89,20 @@ h4 { color: #1f2937; margin-bottom: 0.3rem; }
 .cv-table td { padding: 12px 15px; color: #374151; }
 .cv-table th, .cv-table td { border: 1px solid green; }
 
+/* Bottom Menu (Matches Top Menu Exactly) */
 footer {
   background: #1f2937; color: #008000; text-align: center;
-  padding: 1.2rem; margin-top: auto; width: 100%;
+  padding: 1rem; margin-top: auto; width: 100%;
 }
-footer p { color: #008000; }
+footer p, footer nav, footer div {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem;
+  color: #008000;
+}
+footer a {
+  display: inline-block;
+  color: #e5e7eb; padding: 0.45rem 1rem; border-radius: 6px; font-size: 0.95rem;
+}
+footer a:hover, footer a.active { background: #374151; color: #38bdf8; }
 
 @media (max-width: 700px) {
   .profile-photo { width: 120px; height: 120px; left: 20px; top: 15px; }
@@ -102,70 +111,3 @@ footer p { color: #008000; }
   .marquee h1 { font-size: 1.6rem; }
   .main { padding: 20px 4%; }
 }
-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 0.8rem;
-  padding: 1rem;
-  background: #1f2937;
-  color: #008000;
-  text-align: center;
-  margin-top: auto;
-  width: 100%;
-}
-
-footer a {
-  color: #e5e7eb;
-  padding: 0.45rem 1rem;
-  border-radius: 6px;
-  font-size: 0.95rem;
-}
-
-footer a:hover,
-footer a.active {
-  background: #374151;
-  color: #38bdf8;
-}
-
-footer p {
-  width: 100%;
-  color: #008000;
-  margin-top: 0.4rem;
-}
-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 0.8rem;
-  padding: 1rem;
-  background: #0f172a;
-  color: #5eead4;
-  text-align: center;
-  margin-top: auto;
-  width: 100%;
-}
-
-footer a {
-  color: #e2e8f0;
-  padding: 0.45rem 1rem;
-  border-radius: 6px;
-  font-size: 0.95rem;
-}
-
-footer a:hover,
-footer a.active {
-  background: #0d9488;
-  color: #ffffff;
-}
-
-footer p {
-  width: 100%;
-  color: #5eead4;
-  margin-top: 0.4rem;
-}
-
-
-
