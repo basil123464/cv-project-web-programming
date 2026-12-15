@@ -69,17 +69,49 @@
 
     </section>
   </main>
-   <footer>
-    <nav class="footer-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="details.html">Personal Details</a>
-      <a href="profile.html">Profile</a>
-      <a href="skills.html">Skills</a>
-      <a href="experience.html">Personal Experience</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    
-  </footer>
+ 
+ <style>
+  footer {
+    background: #1f2937;
+    padding: 1rem;
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .footer-links a {
+    color: #e5e7eb;
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    text-decoration: none;
+  }
+
+  .footer-links a:hover,
+  .footer-links a.active {
+    background: #374151;
+    color: #38bdf8;
+  }
+</style>
+
+<footer>
+  <nav class="footer-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="details.html">Personal Details</a>
+    <a href="profile.html">Profile</a>
+    <a href="skills.html">Skills</a>
+    <a href="experience.html">Personal Experience</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+
 
   <footer>
     <p>&copy; <span id="year"></span> Christopher Basil Wanyonyi. All rights reserved.</p>
