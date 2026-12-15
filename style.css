@@ -102,3 +102,30 @@ footer p { color: #008000; }
   .marquee h1 { font-size: 1.6rem; }
   .main { padding: 20px 4%; }
 }
+/* Bottom Menu & Button Polish */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 0.9rem;
+}
+.footer-links a {
+  color: #e5e7eb;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+.footer-links a:hover, .footer-links a.active {
+  background: #374151;
+  color: #38bdf8;
+}
+.btn {
+  margin: 0.4rem;
+  transition: background 0.2s ease;
+}
+.btn:hover {
+  background: #374151;
+  color: #38bdf8;
+}
+
