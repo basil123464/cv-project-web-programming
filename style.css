@@ -134,6 +134,38 @@ footer p {
   color: #008000;
   margin-top: 0.4rem;
 }
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+  background: #0f172a;
+  color: #5eead4;
+  text-align: center;
+  margin-top: auto;
+  width: 100%;
+}
+
+footer a {
+  color: #e2e8f0;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+footer a:hover,
+footer a.active {
+  background: #0d9488;
+  color: #ffffff;
+}
+
+footer p {
+  width: 100%;
+  color: #5eead4;
+  margin-top: 0.4rem;
+}
 
 
 
