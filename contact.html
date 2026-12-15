@@ -18,48 +18,50 @@
   </nav>
 
   <main class="main">
-    <div class="contact-box">
-        <center>
+    <div class="contact-box" style="text-align: center;">
       <h2>Contact Me</h2>
-      <h3>Feel free to reach out to me through the following channels:</h3>
+      <p class="meta">Feel free to reach out to me through the following channels:</p>
 
-      <p><strong>Email:</strong> wanyonyibasil@gmail.com</p>
-      <p><strong>Phone:</strong> +254 796 436 298 | 
-         <a href="https://wa.me/254796436298" target="_blank">WhatsApp Me</a>
-      </p>
-      <p><strong>Location:</strong> Nairobi, Kenya</p>
-      <p> <a href="https://github.com/basil123464/" target="_blank">GitHub</a></p>
-      <p> <a href="https://www.linkedin.com/in/christopher-basil-874ab7386/" target="_blank">LinkedIn</a></p>
-      <p> <a href="https://christopher-basil-portfolio.vercel.app/" target="_blank">Portfolio</a></p> <br>
-      <p>    <a href="mailto:wanyonyi@gmail.com">Email me</a> </p>
+      <div class="item">
+        <p><strong>Email:</strong> <a href="mailto:wanyonyibasil@gmail.com">wanyonyibasil@gmail.com</a></p>
+        <p>
+          <strong>Phone:</strong> +254 796 436 298 |
+          <a href="https://wa.me/254796436298" target="_blank">WhatsApp Me</a>
+        </p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+      </div>
 
-<form action="mailto:wanyonyibasil@gmail.com" method="POST" enctype="text/plain">
-    <label> <b>Your Name</b></label> <br>
-    <input type="text" name="Name" required> <br>
+      <div class="item">
+        <p>
+          <a href="https://github.com/basil123464/" target="_blank">GitHub</a> &bull;
+          <a href="https://www.linkedin.com/in/christopher-basil-874ab7386/" target="_blank">LinkedIn</a> &bull;
+          <a href="https://christopher-basil-portfolio.vercel.app/" target="_blank">Portfolio</a>
+        </p>
+      </div>
 
-    <label> <b>Your Email </b></label> <br>
-    <input type="email" name="Email" required> <br>
+      <form class="contact-form" action="mailto:wanyonyibasil@gmail.com" method="POST" enctype="text/plain">
+        <label><b>Your Name</b></label>
+        <input type="text" name="Name" required>
 
-    <label> <b>Your Message</b></label> <br>
-    <textarea name="Message" rows="4" required></textarea> <br>
+        <label><b>Your Email</b></label>
+        <input type="email" name="Email" required>
 
-    <button type="submit"> <b>Send Message</b>/</button>
-</form>
+        <label><b>Your Message</b></label>
+        <textarea name="Message" rows="4" required></textarea>
 
-     
+        <button type="submit">Send Message</button>
+      </form>
     </div>
   </main>
-   <footer>
-    <nav class="footer-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="details.html">Personal Details</a>
-      <a href="profile.html">Profile</a>
-      <a href="skills.html">Skills</a>
-      <a href="experience.html">Personal Experience</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <p>&copy; Naomi Muthoki Nzoika. All Rights Reserved.</p>
-  </footer>
+
+  <nav class="bottom-nav">
+    <a href="index.html">Home</a>
+    <a href="personal.html">Personal Details</a>
+    <a href="profile.html">Profile</a>
+    <a href="experience.html">Personal Experience</a>
+    <a href="skills.html">Hobbies</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
 
   <footer>
     <p>&copy; <span id="year"></span> Christopher Basil Wanyonyi. All rights reserved.</p>
