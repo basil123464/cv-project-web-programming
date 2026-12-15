@@ -102,30 +102,19 @@ footer p { color: #008000; }
   .marquee h1 { font-size: 1.6rem; }
   .main { padding: 20px 4%; }
 }
-.bottom-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.8rem;
-  padding: 1rem;
-  background: #1f2937;
-  width: 100%;
+.nav-links {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem;
+  padding: 1rem; background: #1f2937; width: 100%;
+}
+.nav-links a {
+  color: #e5e7eb; padding: 0.45rem 1rem; border-radius: 6px; font-size: 0.95rem;
+}
+.nav-links a:hover, .nav-links a.active { background: #374151; color: #38bdf8; }
+
+/* Pushes the bottom menu to the bottom if there is no footer below it */
+.nav-links:last-of-type {
   margin-top: auto;
 }
 
-.bottom-nav a {
-  color: #e5e7eb;
-  padding: 0.45rem 1rem;
-  border-radius: 6px;
-  font-size: 0.95rem;
-  text-decoration: none;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-
-.bottom-nav a:hover,
-.bottom-nav a.active {
-  background: #374151;
-  color: #38bdf8;
-}
 
 
